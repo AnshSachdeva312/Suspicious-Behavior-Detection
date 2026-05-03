@@ -26,3 +26,9 @@ gui.py
 Expression_Detection_Model.ipynb
 Model.ipynb
 Age_Sex_Detection.keras
+
+# Old age-gender model files
+Model.ipynb
+gui.py
+"Output Sample 1.png"
+"Output Sample 2.png"
